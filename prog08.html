@@ -8,19 +8,19 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>Temperatura arduino</h1>
+    <h1>Sistema para conversão de escala de temperatura para volts no Arduino</h1>
 
     <label for="tempMaxima">Qual a temperatura máxima?</label><br>
-    <input type="text" id="tempMaxima"><br>
+    <input type="number" id="tempMaxima"><br>
 
     <label for="tensaoArduino">Qual a tensão máxima do arduino?</label><br>
-    <input type="text" id="tensaoArduino"><br>
+    <input type="number" id="tensaoArduino"><br>
 
     <label for="tempSensor">Qual a temperatura do sensor?</label><br>
-    <input type="text" id="tempSensor"><br>
+    <input type="number" id="tempSensor"><br>
     
-    <button onclick="principal()">Calcular</button><br>
-    <div id="resposta">Resultado</div>
+    <button onclick="principal()">Calcular</button><br><br>
+    <div id="resposta"></div>
 
 </body>
 </html>
